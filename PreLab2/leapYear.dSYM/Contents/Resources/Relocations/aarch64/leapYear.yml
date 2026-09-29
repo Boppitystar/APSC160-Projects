@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/stephbg/Downloads/APSC 160 Projects/PreLab2/leapYear'
+relocations:     []
+...
