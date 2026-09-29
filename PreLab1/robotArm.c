@@ -1,6 +1,7 @@
 /*
 Name: Stephanie Chang 
 Student Number: 21744917
+Email: schang49@student.ubc.ca
 Lab Section: L1N
 Date: Sept 24, 2026 
 Purpose: computes the coordinate (6 decimal places) of 
@@ -14,12 +15,12 @@ each segment to the x axis.
 #include <math.h>
 
 int main (void){
-    double lengthAB; 
-    double lengthBC; 
-    double theta1;
-    double theta2; 
-    double x_coordinate_c; 
-    double y_coordinate_c; 
+    double length_ab = 0; 
+    double length_bc = 0; 
+    double theta1 = 0;
+    double theta2 = 0; 
+    double x_coordinate_c = 0; 
+    double y_coordinate_c = 0; 
 
     printf("Enter the length (metres) of the first segment AB: \n");
     scanf("%lf", &lengthAB);
@@ -35,7 +36,7 @@ int main (void){
     y_coordinate_c = lengthAB*sin(theta1) + lengthBC*sin(theta2);
     
     //%.6f represents single slots to 6 decimals 
-    printf("The coordinates of C are (%.6f, %.6f) \n", x_coordinate_c, y_coordinate_c);
+    printf("The coordinates of C are (%.6lf, %.6lf) \n", x_coordinate_c, y_coordinate_c);
     
     return 0; 
 }

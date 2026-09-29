@@ -9,13 +9,13 @@
  */
 
 #include <stdio.h>
-#include <stdlib.h>
 
 #define POUNDS_PER_NEWTON 1/4.448
 
 int main(void) {
-    double force_newtons; 
-    double force_pounds; 
+    //ALWAYS INITIALIZE VARIABLES TO 0 TO GET RID OF BUGS 
+    double force_newtons = 0; 
+    double force_pounds = 0; 
 
     printf("Input the force in Newtons: \n");
     scanf("%lf", &force_newtons); //lf is double 
