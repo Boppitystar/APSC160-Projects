@@ -6,21 +6,41 @@
  * Purpose: test the double output of a function. 
  */
 
-#include <stdio.h>;
+#include <stdio.h>
 
 int main (void){
-    int a, b, c; 
-    int output1, output2; 
-    output1 = a+b+c; 
-    output2 = a*b*c; 
 
-    scanf("%d", &a);
+    int count = 0; 
+    int letter; 
 
-    if (a > 4)
-        output1 = 4;
-        output2 = 6; 
+    scanf("%d", &letter);
+
+    if (letter == 1){
+        while (count < 3 ){
+            printf("%d", count++);
+        }
+        printf("%d", count);
+    }
+    else {
+        while (count < 3 ){
+            printf("%d", ++count);
+        }
+        printf("%d", count);
+    }
+
+  
+    // int a, b, c; 
+    // int output1, output2; 
+    // output1 = a+b+c; 
+    // output2 = a*b*c; 
+
+    // scanf("%d", &a);
+
+    // if (a > 4)
+    //     output1 = 4;
+    //     output2 = 6; 
     
-    printf("this is %d and this is %d", output1, output2);
+    // printf("this is %d and this is %d", output1, output2);
     return 0; 
     
 }
