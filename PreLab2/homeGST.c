@@ -9,8 +9,11 @@
 
 #include <stdio.h>
 
-#define TAX_BRACKET_SEPERATOR 350000
-#define MAX ASK IF I HAVE TO DO THIS FOR NEXT TIME 
+
+//MAKE ALL CONSTANTS IN THE CONSTANTS LIKE FRC 
+#define LOWER_TAX_BRACKET_SEPERATOR 350000
+#define UPPER_TAX_BRACKET_SEPERATOR 450000
+#define MAX_REBATE 5000
 
 int main (void){
     int purchase_price = 0;
@@ -27,16 +30,16 @@ int main (void){
         printf("The house price cannot be negative. \n");
     }
     else {
-        if (purchase_price <= TAX_BRACKET_SEPERATOR){
+        if (purchase_price <= LOWER_TAX_BRACKET_SEPERATOR){
             rebate = 0.36 * gross_payable; 
             
-            if (rebate > 5000){
-                rebate = 5000; 
+            if (rebate > MAX_REBATE){
+                rebate = MAX_REBATE; 
             }
         }
         //what about the word between if its arleady included 
-        else if (purchase_price > 350000 && purchase_price < 450000){
-            rebate = (5000.0 * (450000 - purchase_price))/100000.00;
+        else if (purchase_price > LOWER_TAX_BRACKET_SEPERATOR && purchase_price < UPPER_TAX_BRACKET_SEPERATOR){
+            rebate = (5000.0 * (UPPER_TAX_BRACKET_SEPERATOR - purchase_price))/100000.00;
         }
         else {
             rebate = 0; 
