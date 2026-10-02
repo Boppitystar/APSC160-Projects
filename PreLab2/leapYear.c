@@ -23,18 +23,22 @@ int main (void){
     if (year < MIN_YEAR){
         printf("The Gregorian Calendar had not been adopted at that time. \n");
     }
-
+    
     //calculates and filters if the year is a leap year or not 
     else if (year % 4 == 0){
+        
+        //filters out the special case in which it also not a leap year 
         if (year % 100 == 0 && year % 400 != 0){
-        printf("%d is not a leap year \n", year);
+            printf("%d is not a leap year \n", year);
         }
+       
         else {
-        printf("%d is a leap year \n", year); 
+            printf("%d is a leap year \n", year); 
         }
     }
+    
     else {
-         printf("%d is not a leap year \n", year);
+        printf("%d is not a leap year \n", year);
     }
 
     return 0; 

@@ -24,12 +24,15 @@ int main (void){
     printf("Enter the purchase price of the home: \n");
     scanf("%d", &purchase_price);
     
-    gross_payable = 0.05 * purchase_price; 
 
     if (purchase_price < 0){
         printf("The house price cannot be negative. \n");
     }
+    
     else {
+        
+        gross_payable = 0.05 * purchase_price; 
+
         if (purchase_price <= LOWER_TAX_BRACKET_SEPERATOR){
             rebate = 0.36 * gross_payable; 
             
@@ -37,10 +40,11 @@ int main (void){
                 rebate = MAX_REBATE; 
             }
         }
-        //what about the word between if its arleady included 
+        
         else if (purchase_price > LOWER_TAX_BRACKET_SEPERATOR && purchase_price < UPPER_TAX_BRACKET_SEPERATOR){
             rebate = (5000.0 * (UPPER_TAX_BRACKET_SEPERATOR - purchase_price))/100000.00;
         }
+       
         else {
             rebate = 0; 
         }
