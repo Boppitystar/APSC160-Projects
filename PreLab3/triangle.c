@@ -1,50 +1,61 @@
-  /**
-   * Name: Stephanie Chang
-   * UBC Number: 21744917
-   * Lab Section: L1N
-   * UBC Email: schang49@student.ubc.ca
-   * Date: Oct. 7, 2026
-   * Purpose: prompts user for input of size of table and prints rows of stars and incrementing numbers 
-   */
+/**
+ * Name: Stephanie Chang
+ * Student Number: 21744917
+ * Lab Section: L1N
+ * UBC email: schang49@student.ubc.ca
+ * Date: Oct. 8, 2026
+ * Purpose: takes the user input of size for both length and width of table, and outputs dots and increnting numbers
+ * in reverse triangles and a triangle 
+ */
 
 #include <stdio.h>
 
 int main (void){
-    int size = 0; 
-    int count = 1; //total colunms 
-    int rows  = 0; //number of rows 
-    int numbers = 0; 
+    int size_table = 0; 
     int dots = 0; 
+    int numbers = 0; 
+    int rows_columns = 1; //rows is equal to columns 
 
-    printf("Enter the size of table you want (1-9 inclusive): \n"); 
-    scanf("%d", &size); 
-   
-    while (size < 1 || size > 9){
-        printf("Error, enter size between 1-9: \n"); 
-        scanf("%d", &size); 
+    printf("Enter the size of table (1-9 inclusive): \n");
+    scanf("%d", &size_table);
+
+    //catches all inputs that are not in given size 
+    while (size_table < 1 || size_table > 9){
+        printf("ERROR: enter size between 1 and 9 \n");
+        scanf("%d", &size_table); 
     }
-    
-    dots = size; 
 
-    while (count <= size){
+    //prints a new row/line up to max rows which is defiend by size table 
+    while (rows_columns <= size_table){
+
+        //resets the dots for the row to greatest dots 
+        dots = size_table - rows_columns; 
+
+        //resets numbers to lowest number possible 
         numbers = 1; 
-        dots = size - count; 
-                
-            while(dots > 0){
-                printf(".");
-                dots--;
-            }
-
-            while(numbers <= count){ 
-                printf("%d", numbers);
-                numbers++; 
-            }
-       
-            printf("\n");
-            
-            count++; 
-            
-
+        
+        //1st inverted triangle with dots, relationships is dots = size - rows; 
+        while (dots > 0){
+            printf(".");
+            dots--; 
         }
-        return 0; 
+
+        //2nd triangle not inverted
+        while (numbers <= rows_columns){
+            printf("%d", numbers); 
+            numbers++; 
+        }
+
+        //enters onto new row 
+        printf(" \n");
+
+        //increases the row count to max size/number of lines 
+        rows_columns++; 
     }
+
+
+
+
+
+    return 0; 
+}
