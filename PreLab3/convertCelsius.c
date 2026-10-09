@@ -10,7 +10,6 @@
 #include <stdio.h>
 
 //f = 9.0/5.0 c + 32
-//ask TA for better name 
 #define FACTOR (9.0/5.0)
 #define CONSTANT 32
 
