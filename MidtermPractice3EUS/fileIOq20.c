@@ -11,6 +11,7 @@
 
 #define INPUT_FILE "MidtermPractice3/fun.coding.dat"
 #define OUTPUT_FILE "my_answers.dat"
+#define PI acos(-1.0)
 
 int main (void){
     FILE *input_file; //ALL CAPS
@@ -22,7 +23,7 @@ int main (void){
     double Y = 0; 
 
     //opens the files 
-    input_file = fopen("MidtermPractice3/fun.coding.dat", "r");
+    input_file = fopen("fun.coding.dat", "r");
     output_file = fopen(OUTPUT_FILE, "w");
 
     //checks if file has data 
@@ -31,6 +32,8 @@ int main (void){
         //while each line has a row of data 
         while(fscanf(input_file, "%*d %lf %*lf %lf %*lf", &A, &theta) == 1){
             
+            theta = theta * PI/180; 
+
             X = A * cos(theta); 
 
             Y = A * sin(theta); 

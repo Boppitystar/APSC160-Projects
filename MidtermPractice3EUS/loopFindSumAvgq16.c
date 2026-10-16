@@ -11,7 +11,7 @@
 
 int main (void){
 
-    //ASK TA IF USE DOUBLE OR INT 
+    //in general can use double 
     int next_number = 0;
     double sum = 0; //is this wrong variable type 
     double count = 1;
@@ -37,6 +37,7 @@ int main (void){
     if (count == 11.0){
         printf("The sum of 11 numbers input is: %.0lf \n", sum);
     
+        //if one of the values is a double it will cast to double 
         average = sum / count; 
 
         printf("The average is: %lf", average);

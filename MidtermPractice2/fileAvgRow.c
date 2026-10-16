@@ -29,14 +29,17 @@ int main (void){
     //checks the inputfile has data 
     if (input_file != NULL){
         
-        while (fscanf(input_file, "%lf", &next_number)){
+        while (fscanf(input_file, "%lf", &next_number) == 1){
 
             //if (next_number != NULL) IS THIS NECESSARY 
             //resets count for 0
             count = 0; 
-            //resets the average to 0 for next row 
+            //resets the sum for next row 
+            sum = 0; 
 
             //records the sum for each row that has 100 numbers, stops when count = 100 
+
+            use if else 
             while(count < 100){
                 sum += next_number; 
                 count++; 
