@@ -77,7 +77,7 @@ int main (void){
             //term calculation for that value of n
             term = inner_calc / (double) n; 
         }
-
+ 
         //absolute value of term to be checked ASK IF BETTER TO BE IN VARIABLE OR NOT 
         size_term = fabs(term);
 
