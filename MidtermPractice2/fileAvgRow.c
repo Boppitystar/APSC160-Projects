@@ -39,7 +39,7 @@ int main (void){
 
             //records the sum for each row that has 100 numbers, stops when count = 100 
 
-            use if else 
+            //use if else for count 
             while(count < 100){
                 sum += next_number; 
                 count++; 
