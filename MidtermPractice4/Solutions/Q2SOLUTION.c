@@ -12,5 +12,30 @@ int main (void){
     int rowCounter = 0; 
     int columnCounter = 0; 
 
-    printf("Enter the ")
+    printf("Enter the number of rows and columns in table: \n"); 
+    scanf("%d", &nRows);
+    scanf("%d", &nCols); 
+
+    rowCounter = 1;
+    
+    while (rowCounter <= nRows){
+        //increments up instead of down 
+        x = countRows * PI / numRows;
+        
+        printf("%4.3f", x);
+        countCols = 1;
+
+        while (countCols <= numCols) {
+            data = sin(countCols * x);
+            if (data > dataMax) {
+                dataMax = data;
+                xAtMax = x;
+            }
+            printf("%8.4f", data);
+            countCols++;
+        }
+        printf("\n");
+        countRows++;
+    }
+
 }

@@ -12,6 +12,8 @@
 #define CHILD_PRICE 13.45 
 #define ADULT_PRICE 21.95
 #define SENIOR_PRICE 18.95 
+#define MIN_AGE 1 
+#define MAX_AGE 125
 
 int main (void){
     int age = 0; 
@@ -20,7 +22,8 @@ int main (void){
     printf("Enter your age (1-125 inclusive): \n");
     scanf("%d", &age); 
 
-    while (age < 1 || age > 125){
+    //STORE THE CONSTANT COMPARISON AS CONSTANTS 
+    while (age < MIN_AGE || age > MAX_AGE){
         printf("Error: enter age between 1-125: \n");
         scanf("%d", &age); 
     }

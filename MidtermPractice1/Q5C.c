@@ -24,7 +24,8 @@ int main (void){
     min_number = number2; 
 
     //accepts next input if previous value is non negative 
-    while (number1 > -1 && number2 > -1){
+    //ZERO IS NOT POSITIVE INTEGER 
+    while (number1 > 0 && number2 > 0){
         //checks values for max and min after previous check on if its positve 
         if (number1 >= max_number){
             max_number = number1; 

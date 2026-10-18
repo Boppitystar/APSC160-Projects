@@ -20,35 +20,44 @@ int main (void){
     FILE *output_file;
 
     input_file = fopen(INPUT_FILE, "r");
-    output_file = fopen(OUTPUT_FILE, "w"); 
 
     //checks if file exists 
     if (input_file != NULL){
 
-        //while there is a next number to read in file 
-        while (fscanf(input_file, "%lf", &next_number) == 1){
-            
-            //if number is greater than 1, set it to 1 
-            if (next_number > MAX){
-                next_number = MAX; 
-            }
-            
-            //if number is less than min, set it to min 
-            else if (next_number < MIN){
-                next_number = MIN; 
+        //OPEN THE OUTPUT FILE AFTER CHECKING IF INPUT FILE EXISTS 
+        output_file = fopen(OUTPUT_FILE, "w"); 
+        if (output_file != NULL){
+
+            //while there is a next number to read in file 
+            while (fscanf(input_file, "%lf", &next_number) == 1){
+                
+                //if number is greater than 1, set it to 1 
+                if (next_number > MAX){
+                    next_number = MAX; 
+                }
+                
+                //if number is less than min, set it to min 
+                else if (next_number < MIN){
+                    next_number = MIN; 
+                }
+
+                //print to outputfile 
+                fprintf(output_file, "%5.2lf \n", next_number);
+
             }
 
-            //print to outputfile 
-            fprintf(output_file, "%5.2lf \n", next_number);
-
+            //closes the files 
+            fclose(input_file);
+            fclose(output_file);
         }
-
-        //closes the files 
-        fclose(input_file);
-        fclose(output_file);
+        else {
+            printf("Error opening output file"); 
+            fclose(input_file);
+            //close input file too 
+        }
     }
     else {
-        printf("Error: file does not exist. \n");
+        printf("Error opening input file. \n");
     }
 
     return 0;
