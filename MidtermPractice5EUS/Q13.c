@@ -16,6 +16,8 @@
 int main (void){
     char conversion_choice = 0; 
     double input_number = 0; 
+    double result = 0;
+    //put input number toresult 
 
     //prompts user to enter number to be converted 
     printf("Enter the number to be converted: \n");
