@@ -26,23 +26,27 @@ int main (void){
     int print_value = 0; 
 
     num_rows = getInputInRange(MIN, MAX); 
-
-    //number of columns is always one greater 
-    num_columns = num_rows + 1; 
-
-    while(count_rows <= num_rows){
+ 
+    //prints 5 rows starting from 0 which is 1 less than num rows cuz of the 0 
+    while(count_rows < num_rows){
 
         //resets column counter 
         count_columns = 0; 
         
-        while (count_columns <= num_columns) {
+        //number of columns is always one greater for each row 
+        num_columns = count_rows + 1;
+        
+        //it printed an extra row and extra 1 so 
+        while (count_columns < num_columns) {
 
             //computes the value at position nrows and rcolumns 
             print_value = choose(count_rows, count_columns); 
             
             //prints the value for that column to the proper spacing 
-            //ASK FOR SPACING
-            printf("%3d", print_value); 
+            //-spacing pushes the triangle forward 
+            if (print_value > 0){
+                printf("%-4d", print_value); 
+            }
             count_columns++; 
         }
 
@@ -50,28 +54,21 @@ int main (void){
 
         count_rows++; 
     }
-
 }
-
 
 /*
  * Parameters: two non negative integers 
  * Purpose: computes nCr, number of unique ways to pick r distinct opjects from group of n distinct objects 
 */
-
 int choose(int n, int r){
     int result = factorial(n) / (factorial(r) * factorial(n - r)); 
     return result; 
 }
 
-
-
 /*
  * Parameters: 1 integer representing max value allowed and 1 integer representing min value allowed 
  * Purpose: prompts user for integer value bewteen min and max, prints error if value entered outside range 
  */
-
-
 int getInputInRange(int min, int max){
     int value = 0; 
     
@@ -86,12 +83,10 @@ int getInputInRange(int min, int max){
     return value; 
 }
 
-
 /** 
  * Parameters: non negative integer 
  * Purpose: returns the factorial of integer 
  */
-
 int factorial(int number){
     int result = 1; //case where number is 1
     int decrement = number - 1; 
