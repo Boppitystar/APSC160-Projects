@@ -1,24 +1,18 @@
 /**
- * Name: Stephanie Chang 
- * Student Number: 21744917 
- * Lab Section: L1N
- * UBC email: schang49@student.ubc.ca
- * Date: Oct. 22, 2026 
- * Parameters: non negative integer 
- * Purpose: returns the factorial of integer 
+ * Purpose: calculates the factorial of a non negative integer 
+ * @param number a non negative integer 
+ * @return integer factorial of the non negative integer number 
  */
-
 int factorial(int number){
-    int result = 1; //case where number is 1
-    int decrement = number - 1; 
-    
-    //multiply for as long as decrement is greater than 0 
-    while (decrement > 0){
-        //saves previous value of number multipled by decrement 
-        number *= (decrement); 
-        //updates result 
+    //for case number = 0, result is 1 
+    int result = 1; 
+    int next_term = number - 1; 
+
+    //multiplies the stored value of number by the next term (n - c) where c decrements from -1 in factorial
+    while (next_term > 0){ 
+        number *= next_term;
         result = number; 
-        decrement--;
+        next_term--; 
     }
 
     return result; 

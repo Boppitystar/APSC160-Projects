@@ -1,104 +1,111 @@
 /**
  * Name: Stephanie Chang 
- * Student Number: 21744917
+ * Student Number: 21744917 
  * Lab Section: L1N
  * UBC email: schang49@student.ubc.ca
- * Date: Oct. 22, 2026 
- * Purpose: prompts user for number of row's in Pascal's triangle and prints the triangle on screen (assume no more than 12 rows)
+ * Date: Oct. 26, 2026
+ * Purpose: prints the size of pascals traingle given the user provided input 
+ * of number of rows in traingle 
  */
 
 #include <stdio.h>
 
-#define MIN 1
-#define MAX 12 
+#define MIN_INPUT 1
+#define MAX_INPUT 12
 
-//MUST MAKE FUNCTION PROTOTYPE BEFORE 
+/**
+ * Purpose: calculates the factorial of a non negative integer 
+ * @param number a non negative integer 
+ * @return integer factorial of the non negative integer number 
+ */
+int factorial(int number);
 
-int getInputInRange(int min, int max); 
-int choose(int n, int r); 
-int factorial(int number); 
+/**
+ * Purpose: computes the number of ways to select r (integer) distinct objects
+ * from a group of n (integer) distinct objects  
+ * @param r number of distinct objects selected
+ * @param n group of total distinct objects to select from 
+ * @return number of ways to select r (integer) objects from n(integer) objects 
+ */
+int choose(int r, int n); 
+
+/**
+ * Purpose: repeatedly prompts the user for input between specified 
+ * min and max range (inclusive ) of accepted value until input is in range 
+ * @param min minimum accepted value for input 
+ * @param max maximum accepted value for output 
+ * @return accepted input between min and max range
+ */
+int getValueInRange(int min, int max);
 
 int main (void){
-    int num_rows = 0; 
-    int count_rows = 0; 
-    int num_columns = 0; 
-    int count_columns = 0; 
-    int print_value = 0; 
+    int rows = 0; 
+    int rowCount = 0; 
+    int columns = 0; 
+    int colCount = 0; 
+    int coefficient = 0; 
 
-    num_rows = getInputInRange(MIN, MAX); 
- 
-    //prints 5 rows starting from 0 which is 1 less than num rows cuz of the 0 
-    while(count_rows < num_rows){
+    //prompts user for row value within defined range  
+    rows = getValueInRange(MIN_INPUT, MAX_INPUT);
 
-        //resets column counter 
-        count_columns = 0; 
-        
-        //number of columns is always one greater for each row 
-        num_columns = count_rows + 1;
-        
-        //it printed an extra row and extra 1 so 
-        while (count_columns < num_columns) {
+    //print inverted 
+    while (rowCount < rows){
+        //total columns for that row is the row number + 1 
+        columns = rowCount + 1; 
+        //resets the columns count for specic row 
+        colCount = 0; 
 
-            //computes the value at position nrows and rcolumns 
-            print_value = choose(count_rows, count_columns); 
+        while (colCount < columns){
+            //calculates the value at specific (row, column) point in triangle using nCR
+            coefficient = choose(colCount, rowCount);
             
-            //prints the value for that column to the proper spacing 
-            //-spacing pushes the triangle forward 
-            if (print_value > 0){
-                printf("%-4d", print_value); 
+            //removes the zeros from triangle 
+            if (coefficient > 0){
+            printf("%4d", coefficient);
             }
-            count_columns++; 
+            colCount++; 
         }
 
         printf("\n"); 
 
-        count_rows++; 
+        rowCount++; 
     }
+
+    return 0;
 }
 
-/*
- * Parameters: two non negative integers 
- * Purpose: computes nCr, number of unique ways to pick r distinct opjects from group of n distinct objects 
-*/
-int choose(int n, int r){
-    int result = factorial(n) / (factorial(r) * factorial(n - r)); 
+int factorial(int number){
+    //for case number = 0, result is 1 
+    int result = 1; 
+    int next_term = number - 1; 
+
+    //multiplies the stored value of number by the next term (n - c) where c decrements from -1 in factorial
+    while (next_term > 0){ 
+        number *= next_term;
+        result = number; 
+        next_term--; 
+    }
+
     return result; 
 }
 
-/*
- * Parameters: 1 integer representing max value allowed and 1 integer representing min value allowed 
- * Purpose: prompts user for integer value bewteen min and max, prints error if value entered outside range 
- */
-int getInputInRange(int min, int max){
+int choose(int r, int n){
+    return factorial(n) / (factorial(r) * factorial(n - r)); 
+}
+
+int getValueInRange(int min, int max){
     int value = 0; 
     
-    printf("Enter integer value between 1 - 12: \n"); 
-    scanf("%d", &value); 
+    //prompts user to enter value between min and max 
+    printf("Enter a integer number between %d and %d inclusive: \n", min, max);
+    scanf("%d", &value);
 
+    //prompts user to enter new value if value entered is outside range 
     while (value < min || value > max){
-        printf("Error enter number within range 1 - 12: \n");
+        printf("Error: enter value between %d and %d inclusive: \n", min, max);
         scanf("%d", &value); 
     }
-    
-    return value; 
+
+    return value;
 }
 
-/** 
- * Parameters: non negative integer 
- * Purpose: returns the factorial of integer 
- */
-int factorial(int number){
-    int result = 1; //case where number is 1
-    int decrement = number - 1; 
-    
-    //multiply for as long as decrement is greater than 0 
-    while (decrement > 0){
-        //saves previous value of number multipled by decrement 
-        number *= (decrement); 
-        //updates result 
-        result = number; 
-        decrement--;
-    }
-
-    return result; 
-}
