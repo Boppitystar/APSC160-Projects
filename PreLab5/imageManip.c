@@ -35,7 +35,6 @@ int max3Values(int num1, int num2, int num3){
  * Parameters: red[] - array of red colour values for image pixels
  * Parameters: green[] - array of green colour values for image pixels                                              AKDKDKDSLJSFDSKK FOR THIS the bracket 
  * Parameters: blue[] - array of blue colour values for image pixels
- * Returns: n/a
  */
 void rgb2grey(int red[], int green[], int blue[], int size){
     int index = 0; 
@@ -59,9 +58,9 @@ void rgb2grey(int red[], int green[], int blue[], int size){
  * Parameters: red[] - array of red colour values for image pixels
  * Parameters: green[] - array of green colour values for image pixels                                              AKDKDKDSLJSFDSKK FOR THIS the bracket 
  * Parameters: blue[] - array of blue colour values for image pixels
- * Returns: n/a
+ * Parameters: filterColour - colour to filter to 
  */
-void filterByChannel(int red[], int green[], int blue[], int size, int filterColour){
+void filterByChannel(int red[], int green[], int blue[], int filterColour){
     int index = 0; 
 
     //modifies and filters each pixels RGB value for the image 
@@ -93,7 +92,6 @@ void filterByChannel(int red[], int green[], int blue[], int size, int filterCol
  * Parameters: red[] - array of red colour values for image pixels
  * Parameters: green[] - array of green colour values for image pixels                                              AKDKDKDSLJSFDSKK FOR THIS the bracket 
  * Parameters: blue[] - array of blue colour values for image pixels
- * Returns: n/a
  */
 void negative(int red[], int green[], int blue[], int size){
     int index = 0; 

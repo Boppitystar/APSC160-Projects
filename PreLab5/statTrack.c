@@ -4,17 +4,16 @@
  * Lab Section: L1N 
  * UBC email: schang49@student.ubc.ca
  * Date: Nov. 4, 2026 
- * Purpose: contains function that compute the mean, sample variance, 
+ * Purpose: contains functions that compute the mean, sample variance, 
  * standard deviation and minumum value of data stored in a array 
  */
 
-#include <stdio.h>
 #include <math.h>
 
 /**
- * Purpose: computes the mmean of data stored in array
+ * Purpose: computes the mean of data stored in a array
  * Parameters: data[] - array, size - size of array 
- * Returns: the mean of data stored in array 
+ * Returns: the mean of data stored in a array 
  */
 double mean(double data[], int size){
     int index = 0; 
