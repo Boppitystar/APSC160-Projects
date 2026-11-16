@@ -13,6 +13,12 @@
 #define TRUE 1 
 #define FALSE 0 
 
+int numOverThreshold(int data[], int size, int threshold);
+int isSameArray(int array1[], int array2[], int size);
+
+
+
+
 /**
  * Q3A 
  * Purpose: computes and returns the number of values in array greater than threshold value 
@@ -47,12 +53,12 @@ int numOverThreshold(int data[], int size, int threshold){
  * FALSE if otherwise 
  */
 int isSameArray(int array1[], int array2[], int size){
-    int doesMatch = TRUE; //flag initially set to false 
+    int doesMatch = TRUE; //flag initially set to true 
     int index = 0; 
 
     //loops over and compares every value stored in both arrays at same index
-    //exits if mismatch found, **only continue if both conditions true**
-    for (index = 0; index < size && doesMatch == FALSE; index++){
+    //exits if mismatch found, **only continue if both conditions true, previous values match**
+    for (index = 0; index < size && doesMatch == TRUE; index++){
         
         //if values of both array at same index do not match set to false 
         if (array1[index] != array2[index]){
@@ -70,7 +76,7 @@ int isSameArray(int array1[], int array2[], int size){
 */
 void printStars(int numStars){
     
-    for(int i = 0; i < numStars, i++){
+    for(int i = 0; i < numStars; i++){
         printf("* ");
     }
 
@@ -156,14 +162,14 @@ double avgAboveThresholdFile(FILE *tempFile, double threshold){
  * Q3F: 
  * Purpose: computes and returns largest difference in abs value
  * between any 2 adjacent entries 
- * @param array - array of integers 
+ * @param data - array of integers 
  * @param size - number of entries in array 
  * @return largest difference in abs value between any 2 adjacent entries 
  * in array 
  */
-int maxDiff(int array[], int size){
+int maxDiff(int data[], int size){
     int index = 0; 
-    int maxDiff = abs(data[index - 1] - data[index]); 
+    int maxDiff = 0; //starting max diff is smallest POSSIBLE max abs diff, 0 
     int currentDiff = 0; 
 
     //
@@ -205,3 +211,4 @@ void printDotted(int size, int spacePosition){
 
     return; 
 }
+
