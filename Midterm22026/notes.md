@@ -1,6 +1,17 @@
 Midterm 2 notes 
 **File Input/Output** 
 
+- make sure to fopen() and fclose()
+- for writing to file, must use fprintf, a loop
+- can directly print TEXT fprintf(file, "hehe"); 
+
+- file I/O 2 WS - Q2 
+    - you can fscanf and fprintf FIRST TABLE LINE by itself 
+    without loop, enter while loop after 
+
+
+**Functions** 
+
 
 **Arrays** 
 - always initiate with zeros to start 
@@ -53,4 +64,4 @@ void function(int array[], int array2[], int result[])
 - returns = sum of first 2 arrays as a third parameter, nothing is returned via return statement DONT DO PUT IN THE PURPOSE/PARAMETERS 
 
 
-**Strings** 
+- can do data[0]++; 
