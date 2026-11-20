@@ -1,6 +1,5 @@
 /**
  * Name: Stephanie Chang 
- * Student Number: 21744917
  * Purpose: reads data from file runScores.txt
  * writes to file bestScores.txt for the id number and best score
  * of each athelete 
@@ -60,16 +59,17 @@ int main(void) {
 */
 int readScores(FILE* inFile, int ids[], double scores[][NUM_HEATS]) {
     int id = 0; 
-    int score1 = 0; 
-    int score2 = 0;
-    int score3 = 0; 
+    double score1 = 0; //data type must match the data type in file 
+    double score2 = 0;
+    double score3 = 0; 
     int row = 0; 
 
-    //reads up to total max atheletes ids and scores 
-    for(row = 0; row < MAX_ATHLETES; row++){
+    //2 conditions: reads up to max size of array OR
+    //for each row: fscanf -- returns number of data pieces read -> must be 4, 
+    //put into if statement inside the for loop 
+    for(row = 0; row < MAX_ATHLETES && fscanf(inFile, "%d %lf %lf %lf", &id, &score1, &score2, &score3) == 4; row++){
 
         //scans the file line for current athlete of id and scores 
-        fscanf(inFile, "%d %lf %lf %lf", &id, &score1, &score2, &score3); 
         for(int col = 0; col < NUM_HEATS; col++){
 
             ids[row] = id; 
@@ -107,7 +107,7 @@ void writeBestToFile(FILE* outFile, int ids[], double scores[][NUM_HEATS], int n
 
         bestScore = rowMax(row, scores); 
 
-        fprintf(outFile, "%d %lf", &ids[row], &scores); 
+        fprintf(outFile, "%d %.1lf \n", ids[row], bestScore); 
 
     }
     
@@ -121,11 +121,11 @@ void writeBestToFile(FILE* outFile, int ids[], double scores[][NUM_HEATS], int n
 * Returns: maximum value found on given row of scores
 */
 double rowMax(int row, double scores[][NUM_HEATS]) {
-    double maxScore = 0; 
+    double maxScore = scores[row][0]; //first value is max 
     int colIndex = 0; 
     
     //calculate and find max score in row 
-    for(colIndex = 0; colIndex < NUM_HEATS; colIndex++){
+    for(colIndex = 1; colIndex < NUM_HEATS; colIndex++){
         
         if (scores[row][colIndex] > maxScore){
             maxScore = scores[row][colIndex];  

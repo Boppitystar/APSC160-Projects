@@ -8,6 +8,8 @@ Midterm 2 notes
 - file I/O 2 WS - Q2 
     - you can fscanf and fprintf FIRST TABLE LINE by itself 
     without loop, enter while loop after 
+    - if reading one or 2 inputs read from main itself and save to variables inside main instead 
+    - 
 
 
 **Functions** 
@@ -15,6 +17,8 @@ Midterm 2 notes
 
 **Arrays** 
 - always initiate with zeros to start 
+- always include MAX SIZE for 2D and 1D arrays 
+- int data[MAX_ROWS][MAX_COLS] = {0}; 
 - int example[5] = {0}; 
 - arr[0] -> 3 
 C starts from zero as first element 
@@ -63,5 +67,14 @@ WS 19.2
 void function(int array[], int array2[], int result[])
 - returns = sum of first 2 arrays as a third parameter, nothing is returned via return statement DONT DO PUT IN THE PURPOSE/PARAMETERS 
 
-
 - can do data[0]++; 
+
+External Practice **VERY IMPORTANT**
+
+- removing data value in place --> use data[index] = data[index + 1]
+
+- C EVALUATES LEFT SIDE of IF STATEMENT BEFORE RIGHT SIDE SO THIS CANT 
+DO THE EXISTENCE CHECK BEFOREEE MAKE SURE TO HAVE NECESSARY CONDITIONS READ BEFORE 
+
+if (garden[rowIndex + 1][colIndex] == 1 && rowIndex + 1 < rows)
+
