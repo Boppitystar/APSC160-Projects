@@ -13,8 +13,8 @@ Midterm 2 notes
 
 
 **Functions** 
-
-
+- ALWAYS WRITE PURPOSE @param and @return FIRST before attempting code 
+- on first instance of function PLZPLZPLZ BRO 
 **Arrays** 
 - always initiate with zeros to start 
 - always include MAX SIZE for 2D and 1D arrays 
