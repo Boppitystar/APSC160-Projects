@@ -1,10 +1,15 @@
-Random numbers (stdlib.h)
+Random numbers (stdlib.h) 
+
+**INCLUDE <stdlib.h> DIFFERENT THEN <stdio.h>
 
 - void srand(int seed)
   set the seed of random number generation 
 
+- if srand not called 
+
 - int rand()
   Generate a random number between 0 to RAND_MAX (inclusive)
+
 
 If you need random number from [0, b): 
  rand() % b; (will never give b)
