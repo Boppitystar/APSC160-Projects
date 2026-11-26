@@ -1,0 +1,41 @@
+<mxfile host="65bd71144e">
+    <diagram id="j0wg0RejQ4SRw70X_rKu" name="Page-1">
+        <mxGraphModel dx="1258" dy="387" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="fsMDIwc1s-hF2WYdGPMs-3" edge="1" parent="1" source="fsMDIwc1s-hF2WYdGPMs-1" style="edgeStyle=none;html=1;" target="fsMDIwc1s-hF2WYdGPMs-2" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="fsMDIwc1s-hF2WYdGPMs-4" connectable="0" parent="fsMDIwc1s-hF2WYdGPMs-3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="1s Pass, LED ON" vertex="1">
+                    <mxGeometry relative="1" x="-0.2286" y="1" as="geometry">
+                        <mxPoint x="9" y="21" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="fsMDIwc1s-hF2WYdGPMs-8" connectable="0" parent="fsMDIwc1s-hF2WYdGPMs-3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="1s Pass, LED OFF" vertex="1">
+                    <mxGeometry relative="1" x="-0.2286" y="1" as="geometry">
+                        <mxPoint x="9" y="-39" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="fsMDIwc1s-hF2WYdGPMs-7" edge="1" parent="1" source="fsMDIwc1s-hF2WYdGPMs-1" style="edgeStyle=none;html=1;startArrow=classic;startFill=1;endArrow=none;endFill=0;" target="fsMDIwc1s-hF2WYdGPMs-6" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="fsMDIwc1s-hF2WYdGPMs-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="LED OFF&amp;nbsp;&lt;div&gt;pin LOW&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="80" width="160" x="160" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="fsMDIwc1s-hF2WYdGPMs-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="LED ON&lt;div&gt;Pin HIGH&amp;nbsp;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="80" width="160" x="400" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="fsMDIwc1s-hF2WYdGPMs-5" edge="1" parent="1" source="fsMDIwc1s-hF2WYdGPMs-2" style="edgeStyle=none;html=1;entryX=0.887;entryY=0.154;entryDx=0;entryDy=0;entryPerimeter=0;" target="fsMDIwc1s-hF2WYdGPMs-1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="fsMDIwc1s-hF2WYdGPMs-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Start" vertex="1">
+                    <mxGeometry height="80" width="160" x="-80" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="fsMDIwc1s-hF2WYdGPMs-9" parent="1" style="whiteSpace=wrap;html=1;" value="BUBBLE = STATE&lt;div&gt;Arrow = transition/event/action&amp;nbsp;&lt;/div&gt;&lt;div&gt;Start arrow = reset&amp;nbsp;&amp;nbsp;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="110" width="150" x="30" y="350" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

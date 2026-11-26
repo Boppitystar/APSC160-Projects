@@ -1,0 +1,59 @@
+<mxfile host="65bd71144e">
+    <diagram id="PLPctcrKEQZDZVa56t5o" name="Page-1">
+        <mxGraphModel dx="1058" dy="587" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="mLYZ23BLw-H2fF8fm3BR-2" edge="1" parent="1" source="mLYZ23BLw-H2fF8fm3BR-1" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="mLYZ23BLw-H2fF8fm3BR-3">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="249.94444444444457" y="120" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="mLYZ23BLw-H2fF8fm3BR-1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="SEG_PINS (each labeled segment of the pin)&amp;nbsp;" vertex="1">
+                    <mxGeometry height="60" width="120" x="190" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="mLYZ23BLw-H2fF8fm3BR-5" edge="1" parent="1" source="mLYZ23BLw-H2fF8fm3BR-3" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;startArrow=classic;startFill=1;endArrow=none;endFill=0;" target="mLYZ23BLw-H2fF8fm3BR-7">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="390" y="70" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="mLYZ23BLw-H2fF8fm3BR-16" edge="1" parent="1" source="mLYZ23BLw-H2fF8fm3BR-3" style="edgeStyle=none;html=1;" target="mLYZ23BLw-H2fF8fm3BR-15" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="mLYZ23BLw-H2fF8fm3BR-3" parent="1" style="whiteSpace=wrap;html=1;" value="Segment A (top bar)" vertex="1">
+                    <mxGeometry height="50" width="135" x="182.5" y="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="mLYZ23BLw-H2fF8fm3BR-8" edge="1" parent="1" source="mLYZ23BLw-H2fF8fm3BR-6" style="edgeStyle=none;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="mLYZ23BLw-H2fF8fm3BR-9" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="mLYZ23BLw-H2fF8fm3BR-6" parent="1" style="whiteSpace=wrap;html=1;" value="Number 0 = ROW 0&amp;nbsp; &amp;nbsp;" vertex="1">
+                    <mxGeometry height="60" width="120" x="550" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="mLYZ23BLw-H2fF8fm3BR-7" parent="1" style="whiteSpace=wrap;html=1;" value="Value = 1 (HIGH) = stored in COLUMN 0" vertex="1">
+                    <mxGeometry height="60" width="120" x="400" y="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="mLYZ23BLw-H2fF8fm3BR-12" edge="1" parent="1" source="mLYZ23BLw-H2fF8fm3BR-9" style="edgeStyle=none;html=1;" target="mLYZ23BLw-H2fF8fm3BR-7">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="mLYZ23BLw-H2fF8fm3BR-9" parent="1" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="DIGIT_SEGMENTS&amp;nbsp; [][] (stores segment values for each number)&amp;nbsp;" vertex="1">
+                    <mxGeometry height="60" width="120" x="400" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="mLYZ23BLw-H2fF8fm3BR-14" edge="1" parent="1" source="mLYZ23BLw-H2fF8fm3BR-13" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="mLYZ23BLw-H2fF8fm3BR-6">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="mLYZ23BLw-H2fF8fm3BR-13" parent="1" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Input: Number 0&amp;nbsp;" vertex="1">
+                    <mxGeometry height="60" width="120" x="710" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="mLYZ23BLw-H2fF8fm3BR-15" parent="1" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="A = PIN 11, set HIGH" vertex="1">
+                    <mxGeometry height="50" width="120" x="10" y="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="mLYZ23BLw-H2fF8fm3BR-18" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="KEY: TYPICALLY THE ROW INDEX/COL INDEX MATCHES FOR DIGIT SEGMENT AND SEGPINS, USE IT TO ADDRESS/ASSIGN/CONNECT VALUES&amp;nbsp;" vertex="1">
+                    <mxGeometry height="90" width="430" x="10" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="mLYZ23BLw-H2fF8fm3BR-19" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Usually READING a value from one array, WRITING a value to corresponding COLUMN in second array&amp;nbsp;" vertex="1">
+                    <mxGeometry height="90" width="430" x="430" y="260" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
