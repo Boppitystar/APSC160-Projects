@@ -1,0 +1,43 @@
+<mxfile host="65bd71144e">
+    <diagram id="Ech9hJ7mOuTun42h1-Va" name="Page-1">
+        <mxGraphModel dx="701" dy="453" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="Hu0ljCmMM8SbgqpmpmbC-3" edge="1" parent="1" source="Hu0ljCmMM8SbgqpmpmbC-1" style="edgeStyle=none;html=1;" target="Hu0ljCmMM8SbgqpmpmbC-2" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="Hu0ljCmMM8SbgqpmpmbC-1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Wrapping + from MIN - MAX&amp;nbsp;" vertex="1">
+                    <mxGeometry height="60" width="180" x="40" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="Hu0ljCmMM8SbgqpmpmbC-5" edge="1" parent="1" source="Hu0ljCmMM8SbgqpmpmbC-2" style="edgeStyle=none;html=1;" target="Hu0ljCmMM8SbgqpmpmbC-4" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="Hu0ljCmMM8SbgqpmpmbC-2" parent="1" style="whiteSpace=wrap;html=1;" value="basically want MAX + 1 = MIN (wrap back to min)&amp;nbsp;" vertex="1">
+                    <mxGeometry height="60" width="120" x="330" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="Hu0ljCmMM8SbgqpmpmbC-7" edge="1" parent="1" source="Hu0ljCmMM8SbgqpmpmbC-4" style="edgeStyle=none;html=1;" target="Hu0ljCmMM8SbgqpmpmbC-6" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="Hu0ljCmMM8SbgqpmpmbC-4" parent="1" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="digit = digit % (MAX + 1)&amp;nbsp;" vertex="1">
+                    <mxGeometry height="60" width="150" x="530" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="Hu0ljCmMM8SbgqpmpmbC-6" parent="1" style="whiteSpace=wrap;html=1;" value="Ex. 0-9 --&amp;gt; 10%10 = 0, which wraps back to 0&amp;nbsp;" vertex="1">
+                    <mxGeometry height="60" width="120" x="545" y="210" as="geometry"/>
+                </mxCell>
+                <mxCell id="DcZd2944_5VXnn9oifQ6-3" edge="1" parent="1" source="DcZd2944_5VXnn9oifQ6-1" style="edgeStyle=none;html=1;" target="DcZd2944_5VXnn9oifQ6-2" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="DcZd2944_5VXnn9oifQ6-1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Wrapping - from MIN - MAX&amp;nbsp;" vertex="1">
+                    <mxGeometry height="60" width="180" x="40" y="290" as="geometry"/>
+                </mxCell>
+                <mxCell id="DcZd2944_5VXnn9oifQ6-2" parent="1" style="whiteSpace=wrap;html=1;" value="basically want -1 to map to 9 so + 10&amp;nbsp; &amp;nbsp;" vertex="1">
+                    <mxGeometry height="60" width="120" x="330" y="290" as="geometry"/>
+                </mxCell>
+                <mxCell id="DcZd2944_5VXnn9oifQ6-4" parent="1" style="whiteSpace=wrap;html=1;" value="encode the bytes with 2^6, map to 1 01111 to 95 == series of 7 numbers to one number&amp;nbsp;" vertex="1">
+                    <mxGeometry height="60" width="120" x="100" y="440" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

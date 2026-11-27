@@ -1,3 +1,9 @@
+/**
+ * Purpose: press button to increment 7 segment display counter, wraps from 0-9 
+ */
+
+
+
 //A = 2 
 const int SEG_PINS[7] = {2, 3, 4, 5, 6, 7, 8}; // a..g
 const int BUTTON_PIN = 11;

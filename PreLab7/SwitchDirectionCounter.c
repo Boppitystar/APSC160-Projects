@@ -1,5 +1,6 @@
 /**
- * Purpose: increments digit display of segments based on direction of switch 
+ * Purpose: increments or decrements digit display of segments 
+ * based on direction of switch 
  */
 
 const int SEG_PINS[7] = {2, 3, 4, 5, 6, 7, 8}; // a..g
