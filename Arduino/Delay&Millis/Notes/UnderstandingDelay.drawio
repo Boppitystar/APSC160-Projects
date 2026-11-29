@@ -1,0 +1,81 @@
+<mxfile host="65bd71144e">
+    <diagram id="bcKebxQFcrQf8QqQX7Py" name="Page-1">
+        <mxGraphModel dx="980" dy="668" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="TN95Mkn4SAl2Qeomi82Q-12" edge="1" parent="1" source="TN95Mkn4SAl2Qeomi82Q-1" style="edgeStyle=orthogonalEdgeStyle;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;curved=1;curveGeometry=1;" target="TN95Mkn4SAl2Qeomi82Q-11">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="TN95Mkn4SAl2Qeomi82Q-25" edge="1" parent="1" source="TN95Mkn4SAl2Qeomi82Q-1" style="edgeStyle=none;html=1;" target="TN95Mkn4SAl2Qeomi82Q-20" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="TN95Mkn4SAl2Qeomi82Q-1" parent="1" style="whiteSpace=wrap;html=1;" value="start of loop&amp;nbsp;" vertex="1">
+                    <mxGeometry height="60" width="120" x="420" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="TN95Mkn4SAl2Qeomi82Q-3" parent="1" style="whiteSpace=wrap;html=1;" value="end of loop" vertex="1">
+                    <mxGeometry height="60" width="120" x="410" y="490" as="geometry"/>
+                </mxCell>
+                <mxCell id="TN95Mkn4SAl2Qeomi82Q-8" edge="1" parent="1" source="TN95Mkn4SAl2Qeomi82Q-4" style="edgeStyle=none;html=1;" target="TN95Mkn4SAl2Qeomi82Q-7" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="TN95Mkn4SAl2Qeomi82Q-4" parent="1" style="whiteSpace=wrap;html=1;" value="Total time: 4000 ms&amp;nbsp;" vertex="1">
+                    <mxGeometry height="60" width="120" x="50" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="TN95Mkn4SAl2Qeomi82Q-10" edge="1" parent="1" source="TN95Mkn4SAl2Qeomi82Q-7" style="edgeStyle=none;html=1;" target="TN95Mkn4SAl2Qeomi82Q-9" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="TN95Mkn4SAl2Qeomi82Q-7" parent="1" style="whiteSpace=wrap;html=1;" value="400 steps * 10 ms&amp;nbsp;" vertex="1">
+                    <mxGeometry height="60" width="120" x="50" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="TN95Mkn4SAl2Qeomi82Q-9" parent="1" style="whiteSpace=wrap;html=1;" value="Short Interval = 10 ms" vertex="1">
+                    <mxGeometry height="60" width="120" x="50" y="330" as="geometry"/>
+                </mxCell>
+                <mxCell id="TN95Mkn4SAl2Qeomi82Q-13" edge="1" parent="1" source="TN95Mkn4SAl2Qeomi82Q-11" style="edgeStyle=orthogonalEdgeStyle;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;curveGeometry=1;exitX=0.439;exitY=1.005;exitDx=0;exitDy=0;exitPerimeter=0;" target="TN95Mkn4SAl2Qeomi82Q-3">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="TN95Mkn4SAl2Qeomi82Q-11" parent="1" style="whiteSpace=wrap;html=1;" value="Total delay = 10 ms&amp;nbsp;" vertex="1">
+                    <mxGeometry height="60" width="80" x="220" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="TN95Mkn4SAl2Qeomi82Q-24" edge="1" parent="1" source="TN95Mkn4SAl2Qeomi82Q-14" style="edgeStyle=none;html=1;" target="TN95Mkn4SAl2Qeomi82Q-23" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="TN95Mkn4SAl2Qeomi82Q-14" parent="1" style="whiteSpace=wrap;html=1;" value="LED: ON&amp;nbsp;&lt;div&gt;if steps &amp;lt; = 400 steps &amp;amp;&amp;amp; button pressed == NOT TRUE&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="70" width="130" x="495" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="TN95Mkn4SAl2Qeomi82Q-29" edge="1" parent="1" source="TN95Mkn4SAl2Qeomi82Q-18" style="edgeStyle=orthogonalEdgeStyle;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="TN95Mkn4SAl2Qeomi82Q-21">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="390" y="370"/>
+                            <mxPoint x="470" y="370"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="TN95Mkn4SAl2Qeomi82Q-18" parent="1" style="whiteSpace=wrap;html=1;" value="LED: OFF&amp;nbsp;&lt;div&gt;if steps &amp;gt; 400 steps&amp;nbsp;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="330" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="TN95Mkn4SAl2Qeomi82Q-27" edge="1" parent="1" source="TN95Mkn4SAl2Qeomi82Q-20" style="edgeStyle=orthogonalEdgeStyle;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="TN95Mkn4SAl2Qeomi82Q-14">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="TN95Mkn4SAl2Qeomi82Q-20" parent="1" style="whiteSpace=wrap;html=1;" value="Steps++;&amp;nbsp;" vertex="1">
+                    <mxGeometry height="30" width="70" x="445" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="TN95Mkn4SAl2Qeomi82Q-30" edge="1" parent="1" source="TN95Mkn4SAl2Qeomi82Q-21" style="edgeStyle=none;html=1;" target="TN95Mkn4SAl2Qeomi82Q-3" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="TN95Mkn4SAl2Qeomi82Q-21" parent="1" style="whiteSpace=wrap;html=1;" value="&lt;div&gt;RESET for next cycle&lt;/div&gt;&lt;div&gt;steps&amp;nbsp;&amp;nbsp;&lt;/div&gt;if steps == 800&amp;nbsp;" vertex="1">
+                    <mxGeometry height="60" width="120" x="410" y="410" as="geometry"/>
+                </mxCell>
+                <mxCell id="TN95Mkn4SAl2Qeomi82Q-28" edge="1" parent="1" source="TN95Mkn4SAl2Qeomi82Q-23" style="edgeStyle=orthogonalEdgeStyle;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="TN95Mkn4SAl2Qeomi82Q-21">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="TN95Mkn4SAl2Qeomi82Q-23" parent="1" style="whiteSpace=wrap;html=1;" value="&lt;div&gt;LED: OFF + buttonPressed = TRUE&lt;/div&gt;if button pressed&amp;nbsp;" vertex="1">
+                    <mxGeometry height="60" width="120" x="500" y="270" as="geometry"/>
+                </mxCell>
+                <mxCell id="TN95Mkn4SAl2Qeomi82Q-26" edge="1" parent="1" source="TN95Mkn4SAl2Qeomi82Q-20" style="edgeStyle=orthogonalEdgeStyle;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="TN95Mkn4SAl2Qeomi82Q-18">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

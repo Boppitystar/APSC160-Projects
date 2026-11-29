@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="Ech9hJ7mOuTun42h1-Va" name="Page-1">
-        <mxGraphModel dx="701" dy="453" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="1413" dy="963" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -35,7 +35,7 @@
                     <mxGeometry height="60" width="120" x="330" y="290" as="geometry"/>
                 </mxCell>
                 <mxCell id="DcZd2944_5VXnn9oifQ6-4" parent="1" style="whiteSpace=wrap;html=1;" value="encode the bytes with 2^6, map to 1 01111 to 95 == series of 7 numbers to one number&amp;nbsp;" vertex="1">
-                    <mxGeometry height="60" width="120" x="100" y="440" as="geometry"/>
+                    <mxGeometry height="80" width="310" x="390" y="410" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>
