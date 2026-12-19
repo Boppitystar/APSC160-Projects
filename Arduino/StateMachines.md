@@ -21,23 +21,34 @@ ledState = state Variable
 - can use: 
 
 enum State { LED_OFF, LED_ON }; //EACH ONE FILLED IN REPRESENTS 0, 1 
+
+//to use them 
 enum State state = LED_OFF; //STATE variable 
 
 state = LED_ON; //transition 
 if(state == LED_OFF){...} //test 
+- better way to give names to numbers 
+ex. const TRUE 1; --> enum State {FALSE,TRUE};
+enum State state = TRUE; 
 
 
 **SWITCH CASE** 
 
 **jumps to case and reads down line by line TILL BREAK OR CLOSING BRACKET** --> if no break it will move to 
-next LINE (not because state = 2)
+next LINE (not because state = 2) 
+**ALWAYS WRITE BREAKS + WRAP CASES IN BRACKETS FOR EASIER**
 - ex. 
                                         switch (state) {
-                                        case 1: state = 2;
+                                        case 1: {
+                                            state = 2;
+                                            break;
+                                        }
                                         case 2: state = 3; break;
                                         case 3: state = 1; break;
+                                        default: do0();  
                                         }
 - Case 2's line runs bc/ SWITCH FELL INTO IT, not because state happened to be 2
+- have DEFAULT CASE FOR ELSE 
 - AFTER CASE 3 --> falls to ending bracket (no looping around)
 - loop, read the clock and inputs --> use SWITCH CASE 
 
